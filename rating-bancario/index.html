@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Rating Bancário: análise gratuita</title>
-<meta name="description" content="Aumente seu Rating Bancário e limpe restrições de forma legal. Análise jurídica do Serasa, Boa Vista, SPC e SCR/Banco Central. Análise inicial gratuita pelo WhatsApp." />
+<meta name="description" content="Score bom não é crédito aprovado. Descubra seu Rating Bancário e limpe restrições de forma legal. Análise jurídica do Serasa, Boa Vista, SPC e SCR/Banco Central. Análise inicial gratuita pelo WhatsApp." />
 <meta name="theme-color" content="#0a1f3c" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="pt_BR" />
@@ -36,6 +36,11 @@
   <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></g></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></g></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65M22 12.65l-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></g></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18M7 6h1v4M16.71 13.88l.7.71-2.82 2.82"/></g></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 </svg>
 
 <main>
@@ -47,9 +52,10 @@
         <p class="pill"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg>Assessoria jurídica de crédito</p>
         <h1 id="hero-title">Aumente seu Rating Bancário e limpe restrições de forma legal</h1>
         <p class="lead">Análise jurídica + estratégia de crédito. Remoção temporária de restrições (quando possível) e melhora real do score, sem mágica e sem promessa falsa.</p>
-        <a class="btn btn--wa js-wa" data-cta="hero" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener">
+        <a class="btn btn--wa js-open-quiz" data-cta="hero" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener">
           <svg class="ico ico--lg" aria-hidden="true"><use href="#i-wa"/></svg>Quero análise do meu rating agora
         </a>
+        <p class="hero__hint">5 perguntas rápidas e você cai no WhatsApp com seu caso já resumido.</p>
         <ul class="assure" aria-label="Como é o atendimento">
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Atendimento via WhatsApp</li>
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Análise inicial gratuita</li>
@@ -57,36 +63,51 @@
         </ul>
       </div>
 
-      <!-- Relatório ilustrativo: mostra o que o lead recebe, sem prometer números -->
-      <figure class="report" aria-label="Exemplo ilustrativo de diagnóstico de rating">
-        <div class="report__head">
-          <span class="report__icon"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg></span>
+      <!-- Relatório ilustrativo: score bom em uma base, crédito recusado no rating final -->
+      <figure class="report" aria-label="Exemplo ilustrativo de rating de crédito">
+        <div class="report__top">
+          <span>Rating de crédito</span>
+          <em>Exemplo</em>
+        </div>
+        <div class="grade">
+          <div class="grade__badge" aria-hidden="true">C-</div>
           <div>
-            <strong>Diagnóstico do rating</strong>
-            <span>Análise jurídica do CPF</span>
+            <p class="grade__label">Classificação de risco</p>
+            <p class="grade__title">Risco crítico</p>
+            <span class="grade__stamp">Recusado</span>
           </div>
         </div>
+        <ol class="ladder" aria-label="Escala de AAA (melhor) a C- (pior)">
+          <li>AAA</li><li>AA</li><li>A</li><li>BBB</li><li>BB</li><li>B</li><li>C</li><li class="is-on">C-</li>
+        </ol>
 
-        <div class="meter">
-          <div class="meter__top"><span>Rating atual</span><b>Baixo</b></div>
-          <div class="meter__bar"><i style="left:22%"></i></div>
-          <div class="meter__scale"><span>Baixo</span><span>Médio</span><span>Bom</span></div>
-        </div>
-
-        <ul class="report__rows">
-          <li><span>Serasa</span><em class="tag tag--bad">Restrição ativa</em></li>
-          <li><span>Boa Vista</span><em class="tag tag--bad">Restrição ativa</em></li>
-          <li><span>SPC</span><em class="tag tag--ok">Sem restrição</em></li>
-          <li><span>SCR · Banco Central</span><em class="tag tag--bad">Prejuízo registrado</em></li>
+        <p class="report__sub">As leituras do risco, cada base na sua régua</p>
+        <ul class="reads">
+          <li>
+            <span class="reads__name">Serasa</span>
+            <span class="reads__bar"><i style="width:64%;background:#22c55e"></i></span>
+            <b class="reads__num">640</b>
+            <em class="tag tag--ok">A</em>
+          </li>
+          <li>
+            <span class="reads__name">Boa Vista</span>
+            <span class="reads__bar"><i style="width:28%;background:#f97316"></i></span>
+            <b class="reads__num">280</b>
+            <em class="tag tag--wait">C</em>
+          </li>
+          <li>
+            <span class="reads__name">Banco Central</span>
+            <span class="reads__bar"><i style="width:39%;background:#f97316"></i></span>
+            <b class="reads__num">390</b>
+            <em class="tag tag--wait">C</em>
+          </li>
         </ul>
 
-        <p class="report__sub">O que é possível neste caso</p>
-        <ul class="report__rows report__rows--plan">
-          <li><span>Negociação jurídica</span><em class="tag tag--ok">Viável</em></li>
-          <li><span>Remoção temporária</span><em class="tag tag--wait">Em análise</em></li>
-          <li><span>Estratégia de rating</span><em class="tag tag--ok">Estruturada</em></li>
-        </ul>
-        <figcaption>Exemplo ilustrativo. Cada diagnóstico depende do seu histórico.</figcaption>
+        <p class="report__why">
+          <svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>
+          <span><b>Motivo da recusa:</b> dívida baixada como prejuízo no Banco Central (SCR).</span>
+        </p>
+        <figcaption>Exemplo ilustrativo baseado em uma análise real, com dados alterados.</figcaption>
       </figure>
     </div>
 
@@ -113,8 +134,57 @@
     </div>
   </section>
 
+  <!-- 2b. O QUE O BANCO ENXERGA (insight tirado dos relatórios reais) -->
+  <section class="band band--soft" aria-labelledby="bank-title">
+    <div class="wrap split split--even">
+      <div>
+        <p class="kicker">O que o banco enxerga</p>
+        <h2 id="bank-title">Score bom não é crédito aprovado</h2>
+        <p class="sublead sublead--tight">Quando você pede crédito, o banco não olha só o seu score. Ele cruza várias bases e chega a um rating de risco, de AAA (melhor) a C- (pior).</p>
+        <ul class="insights">
+          <li>
+            <span class="insights__ico"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></span>
+            <div><strong>Três bases, três réguas</strong><p>Serasa, Boa Vista e Banco Central dão notas diferentes. No exemplo, o Serasa dá&nbsp;A, mas o Banco Central dá&nbsp;C.</p></div>
+          </li>
+          <li>
+            <span class="insights__ico insights__ico--bad"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg></span>
+            <div><strong>Prejuízo no SCR é o sinal mais grave</strong><p>Quer dizer que o banco já deu sua dívida como perda. Em políticas de crédito como a do exemplo, isso sozinho leva à recusa automática, não importa o score.</p></div>
+          </li>
+          <li>
+            <span class="insights__ico"><svg class="ico" aria-hidden="true"><use href="#i-coins"/></svg></span>
+            <div><strong>Valor pequeno também trava</strong><p>No exemplo, cerca de R$&nbsp;400 em negativações e R$&nbsp;1,1&nbsp;mil de prejuízo bastaram para o limite sugerido ficar em R$&nbsp;0, mesmo com renda de R$&nbsp;6,5&nbsp;mil.</p></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="chance-wrap">
+        <figure class="chance" aria-label="Chance de conseguir crédito no exemplo">
+          <p class="chance__title">Chance de conseguir crédito</p>
+          <p class="chance__note">No exemplo, por linha de crédito</p>
+          <ul>
+            <li><span>Cartão de crédito</span><b class="dots" data-n="1" aria-label="1 de 5"><i></i><i></i><i></i><i></i><i></i></b><em class="tag tag--bad">Muito baixa</em></li>
+            <li><span>Empréstimo pessoal</span><b class="dots" data-n="1" aria-label="1 de 5"><i></i><i></i><i></i><i></i><i></i></b><em class="tag tag--bad">Muito baixa</em></li>
+            <li><span>Financiamento de veículo</span><b class="dots" data-n="1" aria-label="1 de 5"><i></i><i></i><i></i><i></i><i></i></b><em class="tag tag--bad">Muito baixa</em></li>
+            <li><span>Crédito com garantia de imóvel</span><b class="dots" data-n="2" aria-label="2 de 5"><i></i><i></i><i></i><i></i><i></i></b><em class="tag tag--wait">Baixa</em></li>
+          </ul>
+          <div class="chance__stats">
+            <div><span>Renda</span><b>R$ 6,5 mil</b></div>
+            <div><span>Limite sugerido</span><b class="is-bad">R$ 0</b></div>
+          </div>
+          <figcaption>Exemplo ilustrativo com dados alterados. Não é aprovação: quem decide é sempre quem concede o crédito.</figcaption>
+        </figure>
+        <div class="ask">
+          <p>Você sabe qual é o seu rating hoje?</p>
+          <a class="btn btn--wa js-open-quiz" data-cta="banco" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener">
+            <svg class="ico ico--lg" aria-hidden="true"><use href="#i-wa"/></svg>Quero descobrir meu rating
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 3. SOLUÇÃO -->
-  <section class="band band--soft" aria-labelledby="sol-title">
+  <section class="band" aria-labelledby="sol-title">
     <div class="wrap split">
       <div>
         <p class="kicker">A solução</p>
@@ -134,14 +204,14 @@
   </section>
 
   <!-- 4. COMO FUNCIONA -->
-  <section class="band" aria-labelledby="how-title">
+  <section class="band band--soft" aria-labelledby="how-title">
     <div class="wrap">
       <p class="kicker">Como funciona</p>
       <h2 id="how-title">Três passos, tudo pelo WhatsApp</h2>
       <ol class="steps">
         <li>
           <span class="steps__n" aria-hidden="true">1</span>
-          <p>Você solicita a <strong>análise gratuita</strong> pelo WhatsApp</p>
+          <p>Você responde <strong>5 perguntas rápidas</strong> e solicita a análise gratuita pelo WhatsApp</p>
         </li>
         <li>
           <span class="steps__n" aria-hidden="true">2</span>
@@ -153,7 +223,7 @@
         </li>
       </ol>
       <div class="cta-row">
-        <a class="btn btn--wa js-wa" data-cta="meio" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener">
+        <a class="btn btn--wa js-open-quiz" data-cta="meio" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener">
           <svg class="ico ico--lg" aria-hidden="true"><use href="#i-wa"/></svg>Quero análise do meu rating agora
         </a>
         <p class="cta-note">Análise inicial gratuita · Sem compromisso</p>
@@ -167,10 +237,10 @@
       <p class="kicker kicker--light">O que está incluso</p>
       <h2 id="inc-title">Um trabalho completo, do diagnóstico ao resultado</h2>
       <ul class="incl">
-        <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-search"/></svg>Diagnóstico completo do rating</li>
-        <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-doc"/></svg>Análise das restrições e do SCR</li>
-        <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-route"/></svg>Estratégia jurídica personalizada</li>
-        <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-chart"/></svg>Acompanhamento até o resultado possível no seu caso</li>
+        <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-search"/></svg><div><strong>Diagnóstico completo do rating</strong><p>Sua classificação de risco e o score nas três bases</p></div></li>
+        <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-doc"/></svg><div><strong>Análise das restrições e do SCR</strong><p>Cada restrição com credor, valor e data, e o que consta no Banco Central: a vencer, vencido e prejuízo</p></div></li>
+        <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-route"/></svg><div><strong>Estratégia jurídica personalizada</strong><p>O que está travando seu crédito e o que dá pra fazer no seu caso</p></div></li>
+        <li><svg class="ico ico--lg" aria-hidden="true"><use href="#i-chart"/></svg><div><strong>Acompanhamento até o resultado possível no seu caso</strong><p>Você acompanha a evolução do começo ao fim</p></div></li>
       </ul>
     </div>
   </section>
@@ -198,12 +268,16 @@
     </div>
   </section>
 
-  <!-- PERGUNTAS FREQUENTES (quebra objeções antes do WhatsApp) -->
+  <!-- PERGUNTAS FREQUENTES -->
   <section class="band band--soft" aria-labelledby="faq-title">
     <div class="wrap">
       <p class="kicker">Dúvidas comuns</p>
       <h2 id="faq-title">Perguntas frequentes</h2>
       <div class="faq">
+        <details>
+          <summary>Score e rating bancário são a mesma coisa?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Não. O score é a nota de uma base, como o Serasa. O rating é a classificação de risco que junta várias bases (Serasa, Boa Vista e Banco Central), suas restrições, sua renda e como você paga. É ele que pesa na hora de liberar ou negar o crédito.</p>
+        </details>
         <details>
           <summary>A análise inicial é gratuita mesmo?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
           <p>Sim. Você chama no WhatsApp, analisamos a sua situação e explicamos o que é possível fazer no seu caso. Sem compromisso de contratar.</p>
@@ -218,7 +292,11 @@
         </details>
         <details>
           <summary>O que é o SCR do Banco Central e por que ele importa?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-          <p>O SCR (Sistema de Informações de Créditos) é onde os bancos registram empréstimos e dívidas. Muitos bancos consultam o SCR antes de liberar crédito, então um prejuízo registrado ali pode barrar sua aprovação mesmo sem restrição no Serasa. Por isso ele entra na análise.</p>
+          <p>O SCR (Sistema de Informações de Créditos) é onde bancos e financeiras registram seus empréstimos, financiamentos e cartões: o que está a vencer, o que está vencido e o que já foi baixado como prejuízo. Muitos bancos consultam o SCR antes de liberar crédito, então um prejuízo ali pode barrar sua aprovação mesmo sem restrição no Serasa.</p>
+        </details>
+        <details>
+          <summary>Preciso informar meu CPF aqui na página?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Não. Aqui você só responde perguntas rápidas sobre o seu objetivo. Os dados para a análise são pedidos no atendimento pelo WhatsApp.</p>
         </details>
         <details>
           <summary>Quanto custa o trabalho jurídico?<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
@@ -234,7 +312,7 @@
       <p class="pill"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>Sem custo para começar</p>
       <h2 id="final-title">Análise inicial gratuita do seu rating</h2>
       <p class="lead">Descubra exatamente o que dá pra fazer no seu caso agora.</p>
-      <a class="btn btn--wa btn--xl js-wa" data-cta="final" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener">
+      <a class="btn btn--wa btn--xl js-open-quiz" data-cta="final" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener">
         <svg class="ico ico--lg" aria-hidden="true"><use href="#i-wa"/></svg>Quero minha análise gratuita no WhatsApp
       </a>
       <ul class="assure assure--center" aria-label="Condições">
@@ -247,7 +325,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <p>Os resultados dependem da análise individual de cada caso e do que for juridicamente possível. Não garantimos aumento de pontuação, aprovação de crédito ou remoção de restrições. Não temos vínculo com Serasa, Boa Vista, SPC ou Banco Central.</p>
+    <p>Os resultados dependem da análise individual de cada caso e do que for juridicamente possível. Não garantimos aumento de pontuação, aprovação de crédito ou remoção de restrições. Não temos vínculo com Serasa, Boa Vista, SPC ou Banco Central. Os exemplos desta página usam dados alterados.</p>
     <!-- Quando tiver os dados, preencha e descomente a linha abaixo (passa mais confiança):
     <p>Advogado responsável: NOME · OAB/UF 000000 · CNPJ 00.000.000/0001-00</p>
     -->
@@ -256,9 +334,43 @@
 </footer>
 
 <!-- Botão flutuante do WhatsApp -->
-<a class="float-wa js-wa" data-cta="flutuante" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener" aria-label="Falar no WhatsApp: análise gratuita">
+<a class="float-wa js-open-quiz" data-cta="flutuante" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener" aria-label="Falar no WhatsApp: análise gratuita">
   <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span>Análise grátis</span>
 </a>
+
+<!-- QUESTIONÁRIO → WHATSAPP
+     Os botões verdes abrem este questionário. As respostas viram a mensagem
+     que o lead manda no WhatsApp. Perguntas e opções ficam em script.js (QUIZ). -->
+<dialog class="quiz" id="quiz" aria-labelledby="quizTitle">
+  <div class="quiz__head">
+    <button class="quiz__icon" type="button" id="quizBack" aria-label="Voltar"><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg></button>
+    <div class="quiz__meta">
+      <p class="quiz__title" id="quizTitle">Sua análise gratuita</p>
+      <p class="quiz__count" id="quizCount" aria-live="polite">Pergunta 1 de 5</p>
+    </div>
+    <button class="quiz__icon" type="button" id="quizClose" aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="quiz__bar" aria-hidden="true"><i id="quizBar"></i></div>
+
+  <div class="quiz__body" id="quizBody"><!-- perguntas renderizadas pelo script --></div>
+
+  <div class="quiz__final" id="quizFinal" hidden>
+    <h3 class="quiz__q">Como podemos te chamar?</h3>
+    <label class="quiz__label" for="quizName">Seu nome</label>
+    <input class="quiz__input" id="quizName" name="nome" type="text" autocomplete="given-name" placeholder="Ex.: Maria" maxlength="60" />
+    <p class="quiz__err" id="quizErr" hidden>Digite seu nome para continuar.</p>
+
+    <p class="quiz__label">Sua mensagem no WhatsApp</p>
+    <div class="bubble" id="quizPreview" aria-live="polite"></div>
+
+    <a class="btn btn--wa quiz__send" id="quizSend" data-cta="questionario" href="https://wa.me/351961395247" target="_blank" rel="noopener">
+      <svg class="ico ico--lg" aria-hidden="true"><use href="#i-wa"/></svg>Enviar no WhatsApp
+    </a>
+    <p class="quiz__tip">O WhatsApp abre com a mensagem pronta. É só tocar em enviar.</p>
+  </div>
+
+  <a class="quiz__skip" data-cta="pular-questionario" href="https://wa.me/351961395247?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20sobre%20melhoria%20de%20rating%20banc%C3%A1rio%20e%20quero%20fazer%20a%20an%C3%A1lise%20gratuita%20do%20meu%20caso." target="_blank" rel="noopener">Prefiro falar direto no WhatsApp</a>
+</dialog>
 
 <script src="script.js" defer></script>
 </body>
