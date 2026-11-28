@@ -5,7 +5,7 @@
      Troque o número aqui (só dígitos, com DDI). Os links do HTML
      usam o mesmo número como reserva caso o JavaScript não carregue. */
   var WHATSAPP = '351961395247';
-  var ABERTURA = 'Olá! Vi a página sobre melhoria de rating bancário e quero fazer a análise gratuita do meu caso.';
+  var ABERTURA = 'Olá, Moretti! Vi a página sobre melhoria de rating bancário e quero fazer a análise gratuita do meu caso.';
 
   /* Perguntas do questionário. "rotulo" é como a resposta aparece na
      mensagem do WhatsApp. multi: true permite marcar várias opções. */
